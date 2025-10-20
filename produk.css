@@ -1,0 +1,144 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f7f7fb;
+  margin: 0;
+  color: #333;
+}
+
+nav {
+  background-color: #79126c;
+  padding: 12px 20px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+nav a {
+  color: #c4f1ff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: rgb(255, 182, 249);
+}
+
+nav a.active {
+  color: #c499f9;
+  text-decoration: underline;
+}
+
+.hero {
+  text-align: center;
+  background: #f0e6fa;
+  padding: 3rem 1rem;
+  color: #4a1f73;
+}
+
+.produk-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.produk-card {
+  display: flex;
+  flex-wrap: wrap;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  max-width: 900px;
+  transition: 0.3s;
+}
+
+.produk-card:hover {
+  transform: scale(1.02);
+}
+
+.produk-card img {
+  width: 100%;
+  max-width: 350px;
+  object-fit: cover;
+}
+
+.produk-info {
+  flex: 1;
+  padding: 2rem;
+}
+
+.produk-info h2 {
+  color: #5b2c82;
+  margin-bottom: 0.5rem;
+}
+
+.deskripsi {
+  margin-top: 1rem;
+  line-height: 1.6;
+}
+
+.tombol-container {
+  margin-top: 1.5rem;
+}
+
+.btn-primary {
+  display: inline-block;
+  background: #ff7b00;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-right: 10px;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #ff9900;
+}
+
+.btn-beli {
+  display: inline-block;
+  background: #5b2c82;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-beli:hover {
+  background: #6c3fa5;
+}
+
+.cara-pesan {
+  margin-top: 1.5rem;
+  background: #f5f0fa;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.cara-pesan h4 {
+  margin-top: 0;
+  color: #5b2c82;
+}
+
+.cara-pesan ol {
+  margin: 0.5rem 0 0;
+  padding-left: 1.5rem;
+}
+
+footer {
+  background-color: #684874;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  color: white;
+  text-align: center;
+  padding: 8px 0;
+  margin-top: 50px;
+  font-size: 0.85em;
+}

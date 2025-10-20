@@ -1,45 +1,48 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pekerjaan Kami</title>
-    <link rel="stylesheet" href="work.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pekerjaan Kami</title>
+  <link rel="stylesheet" href="work.css" />
 </head>
 <body>
-    <nav>
-        <a href="about.html">About</a>
-        <a href="tools.html">Tools</a>
-        <a href="work.html" class="active">Work</a>
-    </nav>
+  <nav>
+    <a href="about.html">About</a>
+    <a href="tools.html">Tools</a>
+    <a href="work.html" class="active">Work</a>
 
-    <header class="hero">
-        <img src="img/work.jpg" alt="Work">
-        <div class="hero-text">
-            <h1>Proyek Kami</h1>
-            <p>Beberapa hasil karya yang telah kami buat.</p>
-        </div>
-    </header>
+  </nav>
 
-    <main>
-    <section class="work-gallery">
-        <div class="work-item">
-            <img src="img/project1.jpg" alt="Project 1">
-            <h3>Website Portofolio</h3>
-        </div>
-        <div class="work-item">
-            <img src="img/project2.jpg" alt="Project 2">
-            <h3>Produk</h3>
-        </div>
-        <div class="work-item">
-            <img src="img/project3.jpg" alt="Project 3">
-            <h3>Web Toko Online</h3>
-        </div>
-    </section>
-    </main>
+  <header class="hero">
+    <img src="img/work.jpg" alt="Work" />
+    <div class="hero-text">
+      <h1>Proyek Kami</h1>
+      <p>Beberapa hasil karya yang telah kami buat.</p>
+    </div>
+  </header>
 
-    <footer>
-        <p>© 2025 Web Statis.</p>
-    </footer>
+  <main>
+    <div class="work-item" onclick="bukaProduk('Jasa Web')">
+      <img src="img/project1.jpg" alt="Project 1">
+      <h3>Website Portofolio</h3>
+    </div>
+
+    <div class="work-item" onclick="bukaProduk('E-Commerce')">
+      <img src="img/project2.jpg" alt="Project 2">
+      <h3>Web Toko Online</h3>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Web Statis.</p>
+  </footer>
+
+  <script>
+    function bukaProduk(kategori) {
+      // arahkan ke produk.php dan kirim parameter kategori
+      window.location.href = `produk.php?kategori=${encodeURIComponent(kategori)}`;
+    }
+  </script>
 </body>
 </html>

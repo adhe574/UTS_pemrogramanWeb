@@ -1,68 +1,68 @@
 body {
-    font-family: 'Poppins', sans-serif;
-    margin: 0;
-    background-color: lch(87.89% 17.29 326.04);
-    color: #333;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: lch(87.89% 17.29 326.04);
+  color: #333;
 }
 
 nav {
-    background-color: #79126c;
-    padding: 12px 20px;
-    text-align: center;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  background-color: #79126c;
+  padding: 12px 20px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
 }
 
 nav a {
-    color: #c4f1ff;
-    margin: 0 15px;
-    text-decoration: none;
-    font-weight: 600;
-    transition: color 0.3s;
+  color: #c4f1ff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
 }
 
 nav a:hover {
-    color: rgb(255, 182, 249);
+  color: rgb(255, 182, 249);
 }
 
 nav a.active {
-    color: #c499f9;
-    text-decoration: underline;
+  color: #c499f9;
+  text-decoration: underline;
 }
 
 .hero {
-    position: relative;
-    text-align: center;
-    color: white;
+  position: relative;
+  text-align: center;
+  color: white;
 }
 
 .hero img {
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
-    filter: brightness(60%);
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  filter: brightness(60%);
 }
 
 .hero-text {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
 }
 
 .hero-text h1 {
-    font-size: 2.5em;
-    margin: 0;
+  font-size: 2.5em;
+  margin: 0;
 }
 
 .hero-text p {
-    font-size: 1.2em;
+  font-size: 1.2em;
 }
 
 .about-section {
-    max-width: 800px;
-    margin: 40px auto;
-    padding: 0 20px;
-    text-align: center;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+  text-align: center;
 }
 
 .about-section p {
@@ -191,13 +191,13 @@ main {
 }
 
 footer {
-    background-color: #684874;
-    position: fixed;
-    bottom: 0;
-    width: 100%;
-    color: white;
-    text-align: center;
-    padding: 15px 0;
-    margin-top: 50px;
-    font-size: 0.85em;
+  background-color: #684874;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  color: white;
+  text-align: center;
+  padding: 8px 0;
+  margin-top: 50px;
+  font-size: 0.85em;
 }
